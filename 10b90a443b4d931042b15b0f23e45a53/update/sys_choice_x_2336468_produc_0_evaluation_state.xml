@@ -21,39 +21,19 @@
             <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Pending</label>
+            <label>New</label>
             <language>en</language>
             <name>x_2336468_produc_0_evaluation</name>
-            <sequence>0</sequence>
-            <synonyms/>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-04 14:46:28</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_id>1659aa843b01d31042b15b0f23e45ac6</sys_id>
-            <sys_mod_count>4</sys_mod_count>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-04 14:53:44</sys_updated_on>
-            <value>-5</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>state</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Open</label>
-            <language>en</language>
-            <name>x_2336468_produc_0_evaluation</name>
-            <sequence>1</sequence>
+            <sequence>100</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-04 14:46:46</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>cb69aa843b01d31042b15b0f23e45ac7</sys_id>
-            <sys_mod_count>4</sys_mod_count>
+            <sys_mod_count>6</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-04 14:53:44</sys_updated_on>
+            <sys_updated_on>2026-12-07 16:28:13</sys_updated_on>
             <value>1</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -61,19 +41,19 @@
             <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Work in Progress</label>
+            <label>In analysis</label>
             <language>en</language>
             <name>x_2336468_produc_0_evaluation</name>
-            <sequence>2</sequence>
+            <sequence>200</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-04 14:45:36</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>33b5aa843b01d31042b15b0f23e45a8b</sys_id>
-            <sys_mod_count>4</sys_mod_count>
+            <sys_mod_count>6</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-04 14:53:44</sys_updated_on>
+            <sys_updated_on>2026-12-07 16:28:20</sys_updated_on>
             <value>2</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -81,60 +61,60 @@
             <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Closed Complete</label>
+            <label>Send reward</label>
             <language>en</language>
             <name>x_2336468_produc_0_evaluation</name>
-            <sequence>3</sequence>
+            <sequence>300</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-04 14:46:08</sys_created_on>
+            <sys_created_on>2026-12-04 14:46:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>e6392a0c3b01d31042b15b0f23e45af5</sys_id>
-            <sys_mod_count>4</sys_mod_count>
+            <sys_id>1659aa843b01d31042b15b0f23e45ac6</sys_id>
+            <sys_mod_count>6</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-04 14:53:45</sys_updated_on>
-            <value>3</value>
+            <sys_updated_on>2026-12-07 16:30:11</sys_updated_on>
+            <value>-5</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
             <element>state</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Closed Incomplete</label>
+            <label>Reproved</label>
             <language>en</language>
             <name>x_2336468_produc_0_evaluation</name>
-            <sequence>4</sequence>
-            <synonyms/>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-04 14:53:45</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_id>791baecc3b01d31042b15b0f23e45a27</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-04 14:53:45</sys_updated_on>
-            <value>4</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>state</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Closed Skipped</label>
-            <language>en</language>
-            <name>x_2336468_produc_0_evaluation</name>
-            <sequence>5</sequence>
+            <sequence>400</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-04 14:46:59</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>a379aa843b01d31042b15b0f23e45ac9</sys_id>
-            <sys_mod_count>4</sys_mod_count>
+            <sys_mod_count>6</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-04 14:53:45</sys_updated_on>
+            <sys_updated_on>2026-12-07 16:30:21</sys_updated_on>
             <value>7</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>state</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Completed</label>
+            <language>en</language>
+            <name>x_2336468_produc_0_evaluation</name>
+            <sequence>500</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-04 14:46:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e6392a0c3b01d31042b15b0f23e45af5</sys_id>
+            <sys_mod_count>7</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-07 16:30:25</sys_updated_on>
+            <value>3</value>
         </sys_choice>
     </sys_choice>
 </record_update>
