@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=9286000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>evaluation_lifecycle</internal_name>
+        <label_cache>[{"name":"194d552c-60e7-40f8-b453-a2a86afb3b4a.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"5b54757a-2380-4711-bcc5-0eb16faa321b":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.b3136f003bc5d31042b15b0f23e45a68}}","label":"Customer Care","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"194d552c-60e7-40f8-b453-a2a86afb3b4a":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Evaluation Record","reference":"x_2336468_produc_0_evaluation","reference_display":"Evaluation","type":"reference","base_type":"reference","usedInstances":{"194d552c-60e7-40f8-b453-a2a86afb3b4a":["record"],"5499a75e-0f1f-4f6e-8976-754de9936e3f":["record"],"f3378aa4-def0-44d2-a30d-d02755fe86b4":[null,"conditions"],"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["record"]},"attributes":{}},{"name":"undefined","usedInstances":{"f3378aa4-def0-44d2-a30d-d02755fe86b4":[null]}},{"name":"5499a75e-0f1f-4f6e-8976-754de9936e3f.record","label":"3 - Update Record➛Evaluation Record","reference":"x_2336468_produc_0_evaluation","reference_display":"Evaluation","type":"reference","base_type":"reference","usedInstances":{"f3378aa4-def0-44d2-a30d-d02755fe86b4":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f3378aa4-def0-44d2-a30d-d02755fe86b4.Record","label":"4 - Look Up Record➛Approval Record","reference":"sysapproval_approver","reference_display":"Approval","type":"reference","base_type":"reference","usedInstances":{"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["reproval_reason"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f3378aa4-def0-44d2-a30d-d02755fe86b4.Table","label":"4 - Look Up Record➛Approval Table","reference":"sysapproval_approver","reference_display":"Approval","type":"table_name","base_type":"table_name","usedInstances":{"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["reproval_reason"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"f3378aa4-def0-44d2-a30d-d02755fe86b4.Record.comments","label":"4 - Look Up Record➛Approval Record➛Comments","reference":"","reference_display":"Comments","type":"journal_input","base_type":"journal_input","parent_table_name":"sysapproval_approver","column_name":"comments","usedInstances":{"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["reproval_reason"]}}]</label_cache>
+        <master_snapshot>df70d4a13bc51f1042b15b0f23e45a68</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Evaluation Lifecycle</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>c7fc94293b091f1042b15b0f23e45ad6</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 17:48:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1f8977553b051f1042b15b0f23e45afd</sys_id>
+        <sys_mod_count>28</sys_mod_count>
+        <sys_name>Evaluation Lifecycle</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name>sys_hub_flow_1f8977553b051f1042b15b0f23e45afd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:46</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>9ffcd4293b091f1042b15b0f23e45a86</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_variable_value action="delete_multiple" query="document_key=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2336468_produc_0_evaluation">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:23:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c7fc94293b091f1042b15b0f23e45ad6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:46</sys_updated_on>
+        <table>x_2336468_produc_0_evaluation</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>1f8977553b051f1042b15b0f23e45afd</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:23:46</sys_created_on>
+        <sys_id>c3fc94293b091f1042b15b0f23e45ad7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:46</sys_updated_on>
+        <trigger display_value="">c7fc94293b091f1042b15b0f23e45ad6</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=1f8977553b051f1042b15b0f23e45afd^sys_idNOT INc3fc94293b091f1042b15b0f23e45ad7"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=1f8977553b051f1042b15b0f23e45afd^sys_idNOT INd389b7553b051f1042b15b0f23e45a02"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>1f8977553b051f1042b15b0f23e45afd</id>
+        <name>Evaluation Lifecycle</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 17:48:57</sys_created_on>
+        <sys_id>d389b7553b051f1042b15b0f23e45a02</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 17:48:57</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d389b7553b051f1042b15b0f23e45a02"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=1f8977553b051f1042b15b0f23e45afd^sys_idNOT IN1c76042d3b451f1042b15b0f23e45aed,a0768c213b851f1042b15b0f23e45a69"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</model>
+        <model_id>1f8977553b051f1042b15b0f23e45afd</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_1f8977553b051f1042b15b0f23e45afd</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 18:45:16</sys_created_on>
+        <sys_id>1c76042d3b451f1042b15b0f23e45aed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1c76042d3b451f1042b15b0f23e45aed"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</model>
+        <model_id>1f8977553b051f1042b15b0f23e45afd</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_1f8977553b051f1042b15b0f23e45afd</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 18:45:17</sys_created_on>
+        <sys_id>a0768c213b851f1042b15b0f23e45a69</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:09</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a0768c213b851f1042b15b0f23e45a69"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1f8977553b051f1042b15b0f23e45afd^sys_idNOT INc8768ced3b051f1042b15b0f23e45a64"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 18:45:16</sys_created_on>
+        <sys_id>c8768ced3b051f1042b15b0f23e45a64</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:43</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeAFdPE1b9vEiwbYblDH2z4EqUCJpE2UJr0SpcS7yL93qIst6+LYsb11ngKRNHnm8MyZYR5+mBz5hJtX5hT5nJgdkwlFQoH4dLUkMKz0sCfQQs8tkMBIyXBlXqkwJh2ThnIxJYslRwoWU8QjGJQhJqF5ZXfMBPGY3K+iWww7we/TbfI9zXwavp89x3X73f7QW4YSx4FneUTPIcWkgHWYRXDC6q98+bg8F8wZxyER5tXDY8dcohCOUPr4H5UppjEENEAjh1iBa7uOY1nOsGv7fde3HewiYlmwYZWPCmbVQMsmYPKsiMAEr7moMRYShO8EX61XzIHwjJ0Feo7Yd9h9aOl1lAD2gGRz608vJyMbDuaSBeRumZKRjmQ4s0nJ44X4kuHXNBKKYq4KGmEkjmA/stSQNYgcEb2fy6dJceAnJtLo8kkuA8TXX0ipkPmxIpEmnDIO1HsZN5GMwxT9ZHx9N7nx/v44vf59PPEm4/vp5PZ6Or4xX9K4vG+x3jFDmGPxsnBe1nf/iRGuL1DECx/QdMwoCNlSfQwUSwrlvXQ2ar6WArNcIhVFB8VUtK3oIvpdkrasVlEHpRMLYf8z/rMu32zwMN32+whhglp069OSbsuRN0BTDSSUo9ul4HxkHwl3Let/EnFuTG/V8BMSKvKU9BDGXoklSHnYWIcoMeE3m/NgnM1mIHsmlrGKXhV1FtvLqwoOYwE/8Nb3UddxStuav88sAjQPkIX35Fuckf4BLIkWVOX46ef8gEksDCmMIA6BI2XANRvFYUYKUkuD3i7QLCcaNuYkUCVt0K9R+esPFkVMzErBtGFJF9TB8FUZUWG5x2B4PGWK168kqcRTSfWD89y2KfUJdayBznLbcn1qWwOrhyh2LStwSnleB9OKUlUEc5Z8Pyzbo1SqfI/br1Kcg7fKubKXlJPtPChI0BLJTeX6NNDsE0FzNLSKOboHueNaltnwzbY6d4V24s4A4QTBL3AR4z6Vfw9/pFw+ge8e741UhmQWyljgqinpIwwGf7dWnMcVfRT8uxvFZoXxS36pv16aQ24upZA1EqsTeKNLbX9EusQCS3TBDf3eaOQHyKF00B8Qx6544wZGI7Z34YmvXHvSpJs2f2wUctKk/wOc8QiANZc8GODx/pgLs9Eds7n34YNPcyI8gBp6XDtdzQ5nnGFSzJ0222tHJ5v8Pjbj6XAU9OzBIBjAiwcynnaJj+yu00OjQd8d9ioZX4OyC6ZqYOanvIOiVZQCaXGDr9nUZT3szynbiCily9HRNTz9OcrOK5VPfUNG6i8yNDS7xu1moXFPoBimD+Nz1XSp5rVqDkh+g/EtJLoz/CLFhwZ0Z3yICXgp7ENcC7JL6z0qikq2L+Ho1xnpDnsj6jb7ER01+dEGTDvMi+9F9pRC0iqqpqZk38RMGvO7tYt4Q25VZFJuL3b0P6cixT45Kc75SHGP7rmKXGx9kr4F7Duqd2kTcrKiJwXxJG20bUaN/F+TBBv+ylBzAtxy6LLhZEPDOGNdybrnWtWDYSNvfs5W0PSdVEm5kQZMGOFPoeU8Va2im9O+rQkeoF7Pbem0R9W3dROgV/BefI07WCJJk+J2FrrD9q3u2VjqSgm1rYg9i9hJo26uZMdF3VjLXov6+Cq16z8DDSgutP48/geLtb164B8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=1f8977553b051f1042b15b0f23e45afd^sys_idNOT IN3a5d08a93b051f1042b15b0f23e45a9c,57f398293bc51f1042b15b0f23e45ac2,7d30102d3b851f1042b15b0f23e45aa0,7df698293bc51f1042b15b0f23e45a12"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:15:29</sys_created_on>
+        <sys_id>3a5d08a93b051f1042b15b0f23e45a9c</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:24:38</sys_updated_on>
+        <ui_id>194d552c-60e7-40f8-b453-a2a86afb3b4a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YTW/bOBD9KwHPjktZliL7FsSbRRf9AJJsL3EgUCQVs6AlV6TSuIL/+45IylLtxLVb95BNLwY4w6HePL0nkr6tkGBojM6idMBHowFOPIx9jKOA4sjniX8WnvmEYtRDGZlzmFlwmhcMxg9ElnWgqi4KTjRnsdenZVHwTK9WkGdCLSRZfnLTIEJnQjLIo/HtXQ8tSAEral6gcbWR2heSJAmXMPWqwbSJUS8X9ZjltJwDrlg0wXeucuIyJ28nkIGiGg7uIf6oecY44EiJVLyH5iRjROfFEo11UUIAemYfM7lcz5iJTNs+5+RRiW/wYH9Qz0s5NEYdB+th7Pix4XRCNLmGlakuizVduaBcWUoYT0kp9UU3Zid8XGiRZ7ZEk0Q21bks59kHSwhaL9B5HaUCEHxR91kjt22l17P861UD8lJkhhHXoswpkesR0boQSalrOBXikhuK52SxENl9vCjyB2GKAcq8fy9h0E9l/hWeqcR91ie0xt0HVkn/EuITE/5EClE38R6WgeJVD6mlupBEqbYV4DD+UtZIbGOuhdiwYCmo62ghFvocnvLAHeZVz8k9oTu1RVsp2eVatT/GA98Ph2FUN8hKGuOY1zliXsKW6v/q5g7T/x4YG/3fOJAbmJ36zTA2ue/Fb8pOPtiE0763W/su0orfquYJ7Uf4BWnftfXixf8j3fNh6Afwc5b62Bt4OOJhFNERJjQKw2DotxoCBNADkTG8amXU+9Cy96uf9j1gNNI+dzhOrhoczwJ0clfwYrL7DalfN0En88GBMn/+G++Fr0nopbjZYNlGtnj+PY6oH/dvJr6U/G2to3CQhCMcsVOW4uR0GPnBKaEcn/LQC3jAQhp4/m9wEfZ2fZlZ9IRIU8Fl99DUJLbN1MkcZqo9UG2Z6tLBeg6us5QZPrWDmPqNHeR41oowfkneek0HKLpTbLyzkXzOyyLb4YB4JpRRxrNO6Mw4zBF7gGwc8Y9FuWmITfA/4wf/jx/+/34YBjul1jmcr1VN84yJGrHquMJ+mbm64p851eo8W/59W1VKwxWC9hPf88MU1k9owHwPDweJFyQ4Hfh8GJAwWq3utl10hBUPc90eVKzv7aXk6kfUOM+15z1X1PVde0p0See94bFu8i/Meq/lPkN3ai0dtdpiJRBEdPcqX02RhT1F4ynK8oxPUW+K6llxLS4ThhkAbp0wsWplx2VBXLnXGba1jCyVmanojDNQpol+F4mNFVz8GP+a7cFI475JyU8mlpJtkprLVIPTsiK2drxrN8Gs9OZGdHe+4Gg73/CP+Y5xdYrXlwvY1uDbd0RH3v0HyaeJX0oWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3a5d08a93b051f1042b15b0f23e45a9c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:44:28</sys_created_on>
+        <sys_id>57f398293bc51f1042b15b0f23e45ac2</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:24:38</sys_updated_on>
+        <ui_id>f3378aa4-def0-44d2-a30d-d02755fe86b4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=57f398293bc51f1042b15b0f23e45ac2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:27:58</sys_created_on>
+        <sys_id>7d30102d3b851f1042b15b0f23e45aa0</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:24:38</sys_updated_on>
+        <ui_id>5499a75e-0f1f-4f6e-8976-754de9936e3f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTWvjMBD9K0FnY+w4DWluS7KBhW4L7ZJLtxhZGicC+WMlOU025L/vyJYdk5Q2hV7C+jbzZqT3xm/s5z0RnEzJCHgQ3oZjFoVRNAyC4WQUJuMoCYc8ogAh8UhOM8BKBaxQHOMNlZVN7PczBdQAj0OfVUpBbg4HxLnQpaS7pSvDDFsLyREn0+cXj5RU4YkGFJnuT6BLKUmagMTSx5bTKUezK23MC1ZlyCsWbfLOdc4dMvgxRwSbLJ0w8AhsDeQckEhKpQaPZDTn1BRqR6ZGVZhA0fwhl7uuYi1y0wjN6FaLv3jzKLB1KaAy5obQhbEbUJNO59TQJzyZmUp18yoEA93MhENKK2lm/VxT8FAaUeRNi6GJbLsLWWX5fTMR0h3Qex+VRhJQWp2WeSMrfVoXr48tyYXI65E4ibJgVHYRNUaJpDKWzp6AhHrGGS1Lka/iUhUbUTcjlcxfSQz8VBaveKcWq9ynzPL2carUX2B+XqeXVAkr4iceg80Hj+idnkmq9VEKzjD+U1kmjTAnIa6nUI8grp1gm5kSpfmGV23AET94zvTJzXsOY7dHQ/XOPBp/Gw+jaDwaT6xUXrE4iMFitH4dZwvwvY99bhUuINquwq/aAG8Td9twlrvr9w7uG8Dtws2X7cLkmnbBybj6ZfhoBYLhux/ZnpNq1+ue/bXBj/7vKggiPjp3+wn6Ob9fwKr1+0KA5PoNmq3ZIUNaBuKG9onhHThYOrD7AXyZ68NxUD9X5P3/5j/w8g/XtUKq/ggAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7d30102d3b851f1042b15b0f23e45aa0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:57:28</sys_created_on>
+        <sys_id>7df698293bc51f1042b15b0f23e45a12</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:24:38</sys_updated_on>
+        <ui_id>881f42c3-a64c-448c-9c8e-401d7fd2dfe6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWy27bOBT9FYKrNONRJNs1Us8qyAPTQacBmkE2dUFQ4pXNliJVknLjMfzvc0k9YjhpJgW6CeqNwfs85/IeSR+3VAo6p1MQafYmmxWTbDIZp+n4dJrls0mejcWEA2R0RDWvACMtFMYKPK+5aoJhuz23wD0IliVFYy1ov9uhX0hXK7657cLQUqykEuin84+fRrTmFit6sHS+PXA9F5LiOSgM/dBjOsToN3U4C1M0FeJisje+6zIvOg95e4EeTApwsnRE4c6DFoBASq4cjGjFteDe2A2de9ugAUmLa602Q8RKat8Srfidk/9i52ka4kpAZkU3hOHIugG15vKCe36DlQvf2GFeRhbg2pkIKHmj/Pm+rQ24rr00uk3xPFd9tlFNpd+3E6FDgb37aByCgDrwDMhbWuXNynz70IO8kjqOpKOoTMHVcOLeW5k3PsDZUlAQZ1zxupZ6yWpr1jImI5QqWSo8JKUy37Cnk0ud8CLgTnCqPLlC+0U033IrA4m/sQwm70bUbdy54s7dU8EZsq9NQNIS6yiwOIU4AhY3ISQXVtb+DFutoQO+G3VLn79+asOKN/cLtVfzfvHv2HgymU1np4GqaAqWMgg+Hq/jgQAu930/JoVnAO2l8E9cgMeBd2p4YHu3n0vet45OC69/mhZOX5IWOhovXgz/J4F0/ORDdm+T4ta7vfW3EEhxxfDyndGLJk0nohS/t+1APFTAMzJ+TBfPQN/r4kqCEu4ROr0ooEKoHlhL70AYnZPcds7hRfHT1JHN0vh7QRr5Bd4XLcXWFjAfbHAwPZVAT44X+vj4rMAbcCRgPjmLJEggQRqHvIlfASkFixaTf4bCJ+QmFiBV4zyxgDesCSdxMxMSKl6H/SO6qXL8k46YsnTgSb4hv2VEanJprbHkT1xEFVrcQDu6CGbNpYoPehP3wJFur0hTI7DaItSQs6DJghJeovp6eCEd7jhqAeaIxhK3MtbjNRSk1XIfmOA9L5dg++/BJAaGe4y8sOsfoVbHbKgSjCcLvdCh9sGoDzuwKWPKmC+sqVn7uZd0f7g8Ya9csgT/l8EGXF1qbzdH2Sts8J2yB+YEJyL90YIuEA59JA8ZydIftZ7I4jDgs5F6KBAGUmE0bp/jaxCDqHa73af/AHJgSzOECwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7df698293bc51f1042b15b0f23e45a12"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1f8977553b051f1042b15b0f23e45afd^sys_idNOT IN784f88ed3b851f1042b15b0f23e45ab1"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5f7094a13bc51f1042b15b0f23e45afe</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:23:48</sys_created_on>
+        <sys_id>784f88ed3b851f1042b15b0f23e45ab1</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:43</sys_updated_on>
+        <ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW8TMRD9K9WeN6v9DEluFVAJCajUVr1AtZq1ZxODYy+2N2mI8t8Z70caQQoI9cht/WY889543u4D3bqmdfZOX1orlipYfHoIA6E8Rt/7QMEag0XAtOLCCa3KDgiDDcjWB976D/CRixtsjN4gpygXtpGwu/9tElsJyQ0OPRswVNmhCRb7n0Ju12ApoUJJtW6dEWpJ1wWnUx1DncxZwrJ0mqVxnM7ypJpmVZLyDBAyyhsvvh4lXLzvkPBZbb4f4XbspA33tJI4DPDRoeJEf1GDtBgGa1AcnDa7I2IQ+LWST8BKKEflAp/8aMV3qp0WhU+skTQy7IPHYzlMr4fZSguG140n2CMOKjncYVq2a/Wx1+HnjjW00o1zJ6S1VA8bT9qzGCjVtyu9vRkbXgnVCRyCUjOQxxM4GkPVOrT+YVDimgqVa2gaGk7pH1N0l4nLOlpKOkS11Ftq6vcpAuaJRzQjiK4If9PB92CEV/GBytDlnmYFVrCy2z0q5wxJOHRjKb+1nlAvcJBS9tOgBMuMaNwl9dngwPoQ/rq4Jzu73yfznBdFyibTGF9N8rieTaq8yCaQwmwKdZVVOUTEjdSBLK0Dh4fD5zaOM9rKL8jcuS1/qbIv4Ys5FHWRxMV5X+TTc74444jnzZD+wQz++f7SC3Ec/zfDqRmELfulHrR1zf/ZCw9+8fsOtt8bjkxYInLnsXfjv94HdrQAgp1CW22+eglP2OEHF0jfrjUGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1f8977553b051f1042b15b0f23e45afd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 18:45:17</sys_created_on>
+        <sys_id>a0768c213b851f1042b15b0f23e45a70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 18:45:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1f8977553b051f1042b15b0f23e45afd</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 18:45:17</sys_created_on>
+        <sys_id>a8768c213b851f1042b15b0f23e45a25</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 18:45:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1f8977553b051f1042b15b0f23e45afd"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>evaluation_lifecycle</internal_name>
+        <label_cache>[{"name":"194d552c-60e7-40f8-b453-a2a86afb3b4a.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"5b54757a-2380-4711-bcc5-0eb16faa321b":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.b3136f003bc5d31042b15b0f23e45a68}}","label":"Customer Care","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"194d552c-60e7-40f8-b453-a2a86afb3b4a":["approval_conditions"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Evaluation Record","reference":"x_2336468_produc_0_evaluation","reference_display":"Evaluation","type":"reference","base_type":"reference","usedInstances":{"194d552c-60e7-40f8-b453-a2a86afb3b4a":["record"],"5499a75e-0f1f-4f6e-8976-754de9936e3f":["record"],"f3378aa4-def0-44d2-a30d-d02755fe86b4":[null,"conditions"],"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["record"]},"attributes":{}},{"name":"undefined","usedInstances":{"f3378aa4-def0-44d2-a30d-d02755fe86b4":[null]}},{"name":"5499a75e-0f1f-4f6e-8976-754de9936e3f.record","label":"3 - Update Record➛Evaluation Record","reference":"x_2336468_produc_0_evaluation","reference_display":"Evaluation","type":"reference","base_type":"reference","usedInstances":{"f3378aa4-def0-44d2-a30d-d02755fe86b4":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f3378aa4-def0-44d2-a30d-d02755fe86b4.Record","label":"4 - Look Up Record➛Approval Record","reference":"sysapproval_approver","reference_display":"Approval","type":"reference","base_type":"reference","usedInstances":{"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["reproval_reason"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"f3378aa4-def0-44d2-a30d-d02755fe86b4.Table","label":"4 - Look Up Record➛Approval Table","reference":"sysapproval_approver","reference_display":"Approval","type":"table_name","base_type":"table_name","usedInstances":{"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["reproval_reason"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","filter_table_source":"v_cluster_transaction"}},{"name":"f3378aa4-def0-44d2-a30d-d02755fe86b4.Record.comments","label":"4 - Look Up Record➛Approval Record➛Comments","reference":"","reference_display":"Comments","type":"journal_input","base_type":"journal_input","parent_table_name":"sysapproval_approver","column_name":"comments","usedInstances":{"881f42c3-a64c-448c-9c8e-401d7fd2dfe6":["reproval_reason"]}}]</label_cache>
+        <master>true</master>
+        <name>Evaluation Lifecycle</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Evaluation Lifecycle">1f8977553b051f1042b15b0f23e45afd</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>df70d4a13bc51f1042b15b0f23e45a68</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:45</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_variable_value action="delete_multiple" query="document_key=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=df70d4a13bc51f1042b15b0f23e45a68^sys_idNOT IN9f70d4a13bc51f1042b15b0f23e45a6a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>df70d4a13bc51f1042b15b0f23e45a68</id>
+        <name>Evaluation Lifecycle</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:10</sys_created_on>
+        <sys_id>9f70d4a13bc51f1042b15b0f23e45a6a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:10</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=9f70d4a13bc51f1042b15b0f23e45a6a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=df70d4a13bc51f1042b15b0f23e45a68^sys_idNOT IN9b70d4a13bc51f1042b15b0f23e45a6c,af70d4a13bc51f1042b15b0f23e45a7f"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</model>
+        <model_id>df70d4a13bc51f1042b15b0f23e45a68</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_df70d4a13bc51f1042b15b0f23e45a68</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:10</sys_created_on>
+        <sys_id>9b70d4a13bc51f1042b15b0f23e45a6c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9b70d4a13bc51f1042b15b0f23e45a6c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</model>
+        <model_id>df70d4a13bc51f1042b15b0f23e45a68</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_df70d4a13bc51f1042b15b0f23e45a68</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>af70d4a13bc51f1042b15b0f23e45a7f</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=af70d4a13bc51f1042b15b0f23e45a7f"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=df70d4a13bc51f1042b15b0f23e45a68^sys_idNOT IN2f70d4a13bc51f1042b15b0f23e45aa5"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>2f70d4a13bc51f1042b15b0f23e45aa5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:44</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeAFdPE1b9vEiwbYblDH2z4EqUCJpE2UJr0SpcS7yL93qIst6+LYsb11ngKRNHnm8MyZYR5+mBz5hJtX5hT5nJgdkwlFQoH4dLUkMKz0sCfQQs8tkMBIyXBlXqkwJh2ThnIxJYslRwoWU8QjGJQhJqF5ZXfMBPGY3K+iWww7we/TbfI9zXwavp89x3X73f7QW4YSx4FneUTPIcWkgHWYRXDC6q98+bg8F8wZxyER5tXDY8dcohCOUPr4H5UppjEENEAjh1iBa7uOY1nOsGv7fde3HewiYlmwYZWPCmbVQMsmYPKsiMAEr7moMRYShO8EX61XzIHwjJ0Feo7Yd9h9aOl1lAD2gGRz608vJyMbDuaSBeRumZKRjmQ4s0nJ44X4kuHXNBKKYq4KGmEkjmA/stSQNYgcEb2fy6dJceAnJtLo8kkuA8TXX0ipkPmxIpEmnDIO1HsZN5GMwxT9ZHx9N7nx/v44vf59PPEm4/vp5PZ6Or4xX9K4vG+x3jFDmGPxsnBe1nf/iRGuL1DECx/QdMwoCNlSfQwUSwrlvXQ2ar6WArNcIhVFB8VUtK3oIvpdkrasVlEHpRMLYf8z/rMu32zwMN32+whhglp069OSbsuRN0BTDSSUo9ul4HxkHwl3Let/EnFuTG/V8BMSKvKU9BDGXoklSHnYWIcoMeE3m/NgnM1mIHsmlrGKXhV1FtvLqwoOYwE/8Nb3UddxStuav88sAjQPkIX35Fuckf4BLIkWVOX46ef8gEksDCmMIA6BI2XANRvFYUYKUkuD3i7QLCcaNuYkUCVt0K9R+esPFkVMzErBtGFJF9TB8FUZUWG5x2B4PGWK168kqcRTSfWD89y2KfUJdayBznLbcn1qWwOrhyh2LStwSnleB9OKUlUEc5Z8Pyzbo1SqfI/br1Kcg7fKubKXlJPtPChI0BLJTeX6NNDsE0FzNLSKOboHueNaltnwzbY6d4V24s4A4QTBL3AR4z6Vfw9/pFw+ge8e741UhmQWyljgqinpIwwGf7dWnMcVfRT8uxvFZoXxS36pv16aQ24upZA1EqsTeKNLbX9EusQCS3TBDf3eaOQHyKF00B8Qx6544wZGI7Z34YmvXHvSpJs2f2wUctKk/wOc8QiANZc8GODx/pgLs9Eds7n34YNPcyI8gBp6XDtdzQ5nnGFSzJ0222tHJ5v8Pjbj6XAU9OzBIBjAiwcynnaJj+yu00OjQd8d9ioZX4OyC6ZqYOanvIOiVZQCaXGDr9nUZT3szynbiCily9HRNTz9OcrOK5VPfUNG6i8yNDS7xu1moXFPoBimD+Nz1XSp5rVqDkh+g/EtJLoz/CLFhwZ0Z3yICXgp7ENcC7JL6z0qikq2L+Ho1xnpDnsj6jb7ER01+dEGTDvMi+9F9pRC0iqqpqZk38RMGvO7tYt4Q25VZFJuL3b0P6cixT45Kc75SHGP7rmKXGx9kr4F7Duqd2kTcrKiJwXxJG20bUaN/F+TBBv+ylBzAtxy6LLhZEPDOGNdybrnWtWDYSNvfs5W0PSdVEm5kQZMGOFPoeU8Va2im9O+rQkeoF7Pbem0R9W3dROgV/BefI07WCJJk+J2FrrD9q3u2VjqSgm1rYg9i9hJo26uZMdF3VjLXov6+Cq16z8DDSgutP48/geLtb164B8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=df70d4a13bc51f1042b15b0f23e45a68^sys_idNOT IN2370d4a13bc51f1042b15b0f23e45a97,2efc94293b091f1042b15b0f23e45a1c,a2fc94293b091f1042b15b0f23e45a1e,ab70d4a13bc51f1042b15b0f23e45a95"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>2370d4a13bc51f1042b15b0f23e45a97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:11</sys_updated_on>
+        <ui_id>5499a75e-0f1f-4f6e-8976-754de9936e3f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVTWvjMBD9K0FnY+w4DWluS7KBhW4L7ZJLtxhZGicC+WMlOU025L/vyJYdk5Q2hV7C+jbzZqT3xm/s5z0RnEzJCHgQ3oZjFoVRNAyC4WQUJuMoCYc8ogAh8UhOM8BKBaxQHOMNlZVN7PczBdQAj0OfVUpBbg4HxLnQpaS7pSvDDFsLyREn0+cXj5RU4YkGFJnuT6BLKUmagMTSx5bTKUezK23MC1ZlyCsWbfLOdc4dMvgxRwSbLJ0w8AhsDeQckEhKpQaPZDTn1BRqR6ZGVZhA0fwhl7uuYi1y0wjN6FaLv3jzKLB1KaAy5obQhbEbUJNO59TQJzyZmUp18yoEA93MhENKK2lm/VxT8FAaUeRNi6GJbLsLWWX5fTMR0h3Qex+VRhJQWp2WeSMrfVoXr48tyYXI65E4ibJgVHYRNUaJpDKWzp6AhHrGGS1Lka/iUhUbUTcjlcxfSQz8VBaveKcWq9ynzPL2carUX2B+XqeXVAkr4iceg80Hj+idnkmq9VEKzjD+U1kmjTAnIa6nUI8grp1gm5kSpfmGV23AET94zvTJzXsOY7dHQ/XOPBp/Gw+jaDwaT6xUXrE4iMFitH4dZwvwvY99bhUuINquwq/aAG8Td9twlrvr9w7uG8Dtws2X7cLkmnbBybj6ZfhoBYLhux/ZnpNq1+ue/bXBj/7vKggiPjp3+wn6Ob9fwKr1+0KA5PoNmq3ZIUNaBuKG9onhHThYOrD7AXyZ68NxUD9X5P3/5j/w8g/XtUKq/ggAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2370d4a13bc51f1042b15b0f23e45a97"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:23:44</sys_created_on>
+        <sys_id>2efc94293b091f1042b15b0f23e45a1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:44</sys_updated_on>
+        <ui_id>f3378aa4-def0-44d2-a30d-d02755fe86b4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VYTW/bOBD9K4LOjlfyt3MrEhgo0G2AJttLt0tQJBVzlyZVkkqaGP7vHYqUbdiKbaEOkGBv5nBIvpl5b0j52zLmNL6M6TSZ5tPpcDJOkn4/SUajPsFplvVHJEsyPIg7scQLBp4WZ4LB8AGL0o3Nk8FFoRWMkf/BNExTbgqBn74Grw/BBWbInAuqmYwvv33vxAXWsK+FNZfLnalTgQmcMQGudwHZDlD7VKyHqJrztk/by6LPfkJp6qAknZj9tExSBhhyLAzrxAssKbZKP60tmmF6I8XGMOfSwo6xc/5p+DOcO0mcX84gKsL83HqIQpK8Ob/GFt9aXRJb6uBK5ooTZnw+KMtxKezVts073BSWK+mX+LD9aiXKhfzs0xGvN6hrApbSAAhWuEAd8hBGfjtXj19qlDMuq5yESaEIlLEeYWs1z0rr8CxjJtgCNkILIAKX98jVnFeLAcuiey9g0M2FeoRDDb+XXUwc8C7kFXdnYL+uzF+x5i6KP2Gbikw5F8AQ5EtoVKmrVD4gIkpTTWgsjd8rXnUcJa8ENmYTOaQc/Sgdbp+HEDHySXNLiOaF/QBbPLAQ3KpTa2N4kILTDeWIkpQ7FKZZIH+XsANdLq+AOZZRlHZJqSHJdrX6x1gweQfN/mUE5vdl9Ft7tRTe8ahr4V1th92UiiDBPdunpg2CBNOzSXCQJO9JhHD429Nge1X5FByRVkoPkoxu+GSUtsjncktb+wppzfMTINQ8v3HMjLKnl1AFmuecCdp008zcxM5N0/t/3jRvkuQAiCJfPS4Fl9WzAYC+FvuHB6mXpTs8q+i1da84GzZkXwM4sip6bq2EE+DUSriFs6M7j6cBYt3vK8rs9vraGATQP5sA+r3zCGC5DnOdyIac1y9FV83a/9n5411/oODWgnTVJLBWZ6Ztz+yt9gXcb6XgbbL5mesXOHfmJ+ULiuy8ZguYw9JwHvL6RY+c3jO7Ob32oso+YvFf03xgHKoLVYX3Cs/T9OAXUrb1POU5WkDleAGvaM0IkMMgrBnKVSkpCu/nDZFcJXOujQ3O+43mCwP9yEiBMCM7Z1HlHa29W17Ex+OoU/kxj+pAwmkmgkCiKpBoHUi7sNs0rcEZH6fnblozzEVVDfg0KrbKybRW+oXGdaSQBxhxYlc7EVR6VlC/3/aaJNDY/o5gfRff2edvTYThbNDDo3E/TZMkTeg4mYzH6WSU5SM8HuQbjSJkJIFuCjvnQBXYHtXUqOuc7Pcf31LbNpoTUNUUvFbSfUb3xjZysKC+UQ3rOPDQUDKlBMNyp6PcwT3xxyzgD3wdvrmu8i7+dSr53W6mvakx16/1bij5X5L/KNlHR7EJS3qTlJKLyTgdXwxyOrqYUjy8wNNsOO5TRgb5OZ8C338BGKjjIscVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2efc94293b091f1042b15b0f23e45a1c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 20:23:44</sys_created_on>
+        <sys_id>a2fc94293b091f1042b15b0f23e45a1e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:44</sys_updated_on>
+        <ui_id>881f42c3-a64c-448c-9c8e-401d7fd2dfe6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VWy27bOBT9FYKrNONRJNs1Us8qyAPTQacBmkE2dUFQ4pXNliJVknLjMfzvc0k9YjhpJgW6CeqNwfs85/IeSR+3VAo6p1MQafYmmxWTbDIZp+n4dJrls0mejcWEA2R0RDWvACMtFMYKPK+5aoJhuz23wD0IliVFYy1ov9uhX0hXK7657cLQUqykEuin84+fRrTmFit6sHS+PXA9F5LiOSgM/dBjOsToN3U4C1M0FeJisje+6zIvOg95e4EeTApwsnRE4c6DFoBASq4cjGjFteDe2A2de9ugAUmLa602Q8RKat8Srfidk/9i52ka4kpAZkU3hOHIugG15vKCe36DlQvf2GFeRhbg2pkIKHmj/Pm+rQ24rr00uk3xPFd9tlFNpd+3E6FDgb37aByCgDrwDMhbWuXNynz70IO8kjqOpKOoTMHVcOLeW5k3PsDZUlAQZ1zxupZ6yWpr1jImI5QqWSo8JKUy37Cnk0ud8CLgTnCqPLlC+0U033IrA4m/sQwm70bUbdy54s7dU8EZsq9NQNIS6yiwOIU4AhY3ISQXVtb+DFutoQO+G3VLn79+asOKN/cLtVfzfvHv2HgymU1np4GqaAqWMgg+Hq/jgQAu930/JoVnAO2l8E9cgMeBd2p4YHu3n0vet45OC69/mhZOX5IWOhovXgz/J4F0/ORDdm+T4ta7vfW3EEhxxfDyndGLJk0nohS/t+1APFTAMzJ+TBfPQN/r4kqCEu4ROr0ooEKoHlhL70AYnZPcds7hRfHT1JHN0vh7QRr5Bd4XLcXWFjAfbHAwPZVAT44X+vj4rMAbcCRgPjmLJEggQRqHvIlfASkFixaTf4bCJ+QmFiBV4zyxgDesCSdxMxMSKl6H/SO6qXL8k46YsnTgSb4hv2VEanJprbHkT1xEFVrcQDu6CGbNpYoPehP3wJFur0hTI7DaItSQs6DJghJeovp6eCEd7jhqAeaIxhK3MtbjNRSk1XIfmOA9L5dg++/BJAaGe4y8sOsfoVbHbKgSjCcLvdCh9sGoDzuwKWPKmC+sqVn7uZd0f7g8Ya9csgT/l8EGXF1qbzdH2Sts8J2yB+YEJyL90YIuEA59JA8ZydIftZ7I4jDgs5F6KBAGUmE0bp/jaxCDqHa73af/AHJgSzOECwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a2fc94293b091f1042b15b0f23e45a1e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>ab70d4a13bc51f1042b15b0f23e45a95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:11</sys_updated_on>
+        <ui_id>194d552c-60e7-40f8-b453-a2a86afb3b4a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1YTW/bOBD9KwHPjktZliL7FsSbRRf9AJJsL3EgUCQVs6AlV6TSuIL/+45IylLtxLVb95BNLwY4w6HePL0nkr6tkGBojM6idMBHowFOPIx9jKOA4sjniX8WnvmEYtRDGZlzmFlwmhcMxg9ElnWgqi4KTjRnsdenZVHwTK9WkGdCLSRZfnLTIEJnQjLIo/HtXQ8tSAEral6gcbWR2heSJAmXMPWqwbSJUS8X9ZjltJwDrlg0wXeucuIyJ28nkIGiGg7uIf6oecY44EiJVLyH5iRjROfFEo11UUIAemYfM7lcz5iJTNs+5+RRiW/wYH9Qz0s5NEYdB+th7Pix4XRCNLmGlakuizVduaBcWUoYT0kp9UU3Zid8XGiRZ7ZEk0Q21bks59kHSwhaL9B5HaUCEHxR91kjt22l17P861UD8lJkhhHXoswpkesR0boQSalrOBXikhuK52SxENl9vCjyB2GKAcq8fy9h0E9l/hWeqcR91ie0xt0HVkn/EuITE/5EClE38R6WgeJVD6mlupBEqbYV4DD+UtZIbGOuhdiwYCmo62ghFvocnvLAHeZVz8k9oTu1RVsp2eVatT/GA98Ph2FUN8hKGuOY1zliXsKW6v/q5g7T/x4YG/3fOJAbmJ36zTA2ue/Fb8pOPtiE0763W/su0orfquYJ7Uf4BWnftfXixf8j3fNh6Afwc5b62Bt4OOJhFNERJjQKw2DotxoCBNADkTG8amXU+9Cy96uf9j1gNNI+dzhOrhoczwJ0clfwYrL7DalfN0En88GBMn/+G++Fr0nopbjZYNlGtnj+PY6oH/dvJr6U/G2to3CQhCMcsVOW4uR0GPnBKaEcn/LQC3jAQhp4/m9wEfZ2fZlZ9IRIU8Fl99DUJLbN1MkcZqo9UG2Z6tLBeg6us5QZPrWDmPqNHeR41oowfkneek0HKLpTbLyzkXzOyyLb4YB4JpRRxrNO6Mw4zBF7gGwc8Y9FuWmITfA/4wf/jx/+/34YBjul1jmcr1VN84yJGrHquMJ+mbm64p851eo8W/59W1VKwxWC9hPf88MU1k9owHwPDweJFyQ4Hfh8GJAwWq3utl10hBUPc90eVKzv7aXk6kfUOM+15z1X1PVde0p0See94bFu8i/Meq/lPkN3ai0dtdpiJRBEdPcqX02RhT1F4ynK8oxPUW+K6llxLS4ThhkAbp0wsWplx2VBXLnXGba1jCyVmanojDNQpol+F4mNFVz8GP+a7cFI475JyU8mlpJtkprLVIPTsiK2drxrN8Gs9OZGdHe+4Gg73/CP+Y5xdYrXlwvY1uDbd0RH3v0HyaeJX0oWAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ab70d4a13bc51f1042b15b0f23e45a95"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=df70d4a13bc51f1042b15b0f23e45a68^sys_idNOT INef70d4a13bc51f1042b15b0f23e45a92"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5f7094a13bc51f1042b15b0f23e45afe</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Evaluation Lifecycle">df70d4a13bc51f1042b15b0f23e45a68</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>ef70d4a13bc51f1042b15b0f23e45a92</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:45</sys_updated_on>
+        <ui_id>5b54757a-2380-4711-bcc5-0eb16faa321b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnWaBeru1b4DRAgbQBkiCXNhBWFGWzpUSVpOy4gv+9Sz1so3UfQXPsTZxd7s4sd6CWqMbWjTUP6tIYsarI4uOTR0TlMPxuSQUlJwvCVJULK1SVdoBHNiAbF3jrPsBFLu54rdWG5xjNhakl7B5/m8TWQuaaDz1r0FjZck0W7Q8hkWONgkIRzFnAonAahZSGszjIplEWhHkEHCIsKCHjElOXI9mLmw7xfqnC7mqHG6tFtRrON0OV+xFUOnesAuoR/mx5lSP7RQHScI+UUOVgld4dEM0hv63kEViLymI54pKfjfiGDcMkcYkFR4mM98HDMR2G18PFFVhAKg2zjR5S2VoJxk0/nJwX0Ei7PMX6hNvaSe2vWMjkeFvJpqw+9BMhhwLjWyHSGCTBa6fUUR90FPdrtb0bWV6LqpvKEJSKgTycwOLsssY6Pi3hkpdYKC2hrnGiqVsA0V1GLqW/knjwC6m22NTtoA/MEfdxsOBfI37VwY+ghVPxHsvg5Z5mBkawtNtXLIdj4mTvEbMzSwnGHEXidNOvjaPYSx7Epf183BWmRW0vsfOGDzr23s/rf7L5bRvM4zxJQjaZUv5mEtNiNsniJJpACLMpFFmUxeAjW9QLMjUWLN/vPzWURrjbnzmz57zyWmVf5q45JEUS0OS8u+LpOXed8dULLRX+wVLuPf/SUZTS/5b6Z0sJk/ZGGLR1zV/RUU/OPn3Pw6yZMEjtwWHvxv+OC+xwuQQ7hbZKf3Gijtj+OwDRp9HBBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_df70d4a13bc51f1042b15b0f23e45a68</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>2370d4a13bc51f1042b15b0f23e45a87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_df70d4a13bc51f1042b15b0f23e45a68</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:11</sys_created_on>
+        <sys_id>a770d4a13bc51f1042b15b0f23e45a7b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 19:29:11</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_df70d4a13bc51f1042b15b0f23e45a68"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>1f8977553b051f1042b15b0f23e45afd</sys_id>
+        <latest_snapshot>df70d4a13bc51f1042b15b0f23e45a68</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch7w47-11-13-2026_11-18-2026_1917.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=1f8977553b051f1042b15b0f23e45afd^sys_idNOT INbf70d4a13bc51f1042b15b0f23e45acc"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"bf70d4a13bc51f1042b15b0f23e45acc","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>1f8977553b051f1042b15b0f23e45afd</plan_id>
+        <snapshot>7b2ddc293b091f1042b15b0f23e45a96</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 19:29:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bf70d4a13bc51f1042b15b0f23e45acc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 20:23:46</sys_updated_on>
+        <trigger display_value="">c7fc94293b091f1042b15b0f23e45ad6</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=1f8977553b051f1042b15b0f23e45afd"/>
+</record_update>
