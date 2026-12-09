@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
+    <sysevent_email_action action="INSERT_OR_UPDATE">
+        <action_insert>false</action_insert>
+        <action_update>false</action_update>
+        <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+        <collection>x_2336468_produc_0_evaluation</collection>
+        <condition/>
+        <content_type>text/html</content_type>
+        <default_digest>false</default_digest>
+        <default_interval/>
+        <description/>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+        <digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digest_type>single</digest_type>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name>activate.life.cycle.migration</event_name>
+        <event_parm_1>false</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>triggered</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item>event.parm1</item>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<div style="margin: 0; padding: 30px 15px; background-color: #f4f6f9; font-family: Arial, Helvetica, sans-serif; color: #333333;">
+<table style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-collapse: collapse;" border="0" width="100%" cellspacing="0" cellpadding="0"><!-- Header -->
+<tbody>
+<tr>
+<td style="background-color: #24364b; padding: 25px 30px; text-align: center;">
+<h1 style="margin: 0; color: #ffffff; font-size: 22px; font-weight: 600;">Product Evaluation</h1>
+<p style="margin: 8px 0 0; color: #d5deea; font-size: 13px;">Evaluation Status Notification</p>
+</td>
+</tr>
+<!-- Content -->
+<tr>
+<td style="padding: 30px;"><!-- Approval Status -->
+<div style="margin-bottom: 22px; text-align: center;"><span style="display: inline-block; padding: 9px 20px; background-color: #e5f5e9; color: #218838; border-radius: 20px; font-size: 13px; font-weight: bold;"> APPROVED </span></div>
+<h2 style="margin: 0 0 15px; color: #24364b; font-size: 20px;">Product Evaluation Approved!</h2>
+<p style="margin: 0 0 15px; font-size: 14px; line-height: 1.7;">Hello,</p>
+<p style="margin: 0 0 22px; font-size: 14px; line-height: 1.7; color: #555555;">Great news! Your product evaluation has been <strong style="color: #218838;">successfully approved</strong>. We appreciate your participation and the time you dedicated to completing the evaluation.</p>
+<!-- Product Information -->
+<table style="background-color: #f7f8fa; border: 1px solid #e5e8ed; border-radius: 6px; margin-bottom: 22px;" border="0" width="100%" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td style="padding: 15px 18px; border-bottom: 1px solid #e5e8ed;" colspan="2"><strong style="font-size: 15px; color: #24364b;"> Product Information </strong></td>
+</tr>
+<tr>
+<td style="padding: 12px 18px; font-size: 13px; color: #777777; width: 40%;">Product Name</td>
+<td style="padding: 12px 18px; font-size: 13px; color: #333333;">${product.name}</td>
+</tr>
+<tr>
+<td style="padding: 12px 18px; font-size: 13px; color: #777777;">Product Code</td>
+<td style="padding: 12px 18px; font-size: 13px; color: #333333;">${product.number}</td>
+</tr>
+<tr>
+<td style="padding: 12px 18px; font-size: 13px; color: #777777;">Evaluator</td>
+<td style="padding: 12px 18px; font-size: 13px; color: #333333;">${sys_created_by}</td>
+</tr>
+<tr>
+<td style="padding: 12px 18px; font-size: 13px; color: #777777;">Evaluation Date</td>
+<td style="padding: 12px 18px; font-size: 13px; color: #333333;">${sys_created_on}</td>
+</tr>
+</tbody>
+</table>
+<!-- Reward Information -->
+<div style="margin-bottom: 22px; padding: 20px; background-color: #f0f9f2; border: 1px solid #c8e6ce; border-radius: 6px; text-align: center;">
+<h3 style="margin: 0 0 10px; color: #218838; font-size: 17px;">Congratulations! You've Earned a Reward!</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.7; color: #555555;">As a thank you for your participation, you will receive a reward for your approved product evaluation.</p>
+<p style="margin: 12px 0 0; font-size: 13px; line-height: 1.6; color: #555555;"><strong>Reward:</strong> ${reward}</p>
+</div>
+<p style="margin: 0 0 15px; font-size: 14px; line-height: 1.7; color: #555555;">Thank you for being part of this initiative. Your contribution helps us improve our products and provide a better experience for our customers.</p>
+<p style="margin: 25px 0 0; font-size: 14px; line-height: 1.7; color: #555555;">Best regards,<br><strong style="color: #24364b;">Product Evaluation Team</strong></p>
+</td>
+</tr>
+<!-- Footer -->
+<tr>
+<td style="padding: 20px 30px; background-color: #f4f6f9; text-align: center; border-top: 1px solid #e5e8ed;">
+<p style="margin: 0; font-size: 11px; line-height: 1.6; color: #888888;">This is an automated notification. Please do not reply to this email.</p>
+<p style="margin: 6px 0 0; font-size: 11px; color: #aaaaaa;">Powered by ServiceNow</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>Approval Evaluation </name>
+        <omit_watermark>false</omit_watermark>
+        <order>100</order>
+        <push_message_only>false</push_message_only>
+        <recipient_fields>opened_by</recipient_fields>
+        <recipient_groups/>
+        <recipient_users/>
+        <reply_to/>
+        <send_self>true</send_self>
+        <sms_alternate/>
+        <style/>
+        <subject>Product Evaluation request ${number} approved! </subject>
+        <subscribable>false</subscribable>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 17:04:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fb0930b53bc59f1042b15b0f23e45a93</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Approval Evaluation </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name>sysevent_email_action_fb0930b53bc59f1042b15b0f23e45a93</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 17:06:29</sys_updated_on>
+        <sys_version>2</sys_version>
+        <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+        <type>email</type>
+        <weight>0</weight>
+    </sysevent_email_action>
+</record_update>
