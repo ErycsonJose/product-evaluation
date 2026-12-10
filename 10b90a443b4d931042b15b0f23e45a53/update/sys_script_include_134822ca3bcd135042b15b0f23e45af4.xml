@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2336468_produc_0.ProdEvalUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ProdEvalUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ProdEvalUtils = Class.create();
+ProdEvalUtils.prototype = {
+    initialize: function() {
+    },
+	refQualProduct: function() {
+		var evaluatedProducts = [];
+		var availableProducts = [];
+
+		// 1 - Buscar registros já avaliados
+
+		var gr =  new GlideRecord("x_2336468_produc_0_evaluation");
+		gr.addQuery("opened_by",gs.getUserID());
+		gr.query();
+
+		while(gr.next()){
+			evaluatedProducts.push(gr.getValue("product"));
+		}
+
+		// 2 - Filtrar quais produtos não foram avaliados
+
+		var gr_products = new GlideRecord("x_2336468_produc_0_product");
+
+	},
+
+    type: 'ProdEvalUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 21:26:37</sys_created_on>
+        <sys_id>134822ca3bcd135042b15b0f23e45af4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ProdEvalUtils</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name>sys_script_include_134822ca3bcd135042b15b0f23e45af4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 21:26:37</sys_updated_on>
+    </sys_script_include>
+</record_update>

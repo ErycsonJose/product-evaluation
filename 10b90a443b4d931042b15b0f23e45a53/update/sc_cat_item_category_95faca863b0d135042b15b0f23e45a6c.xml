@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="Product Evaluation">52d54e4e3bc9135042b15b0f23e45a8a</sc_cat_item>
+        <sc_category display_value="Compre S.A.">423206c63bc9135042b15b0f23e45a8b</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 17:41:12</sys_created_on>
+        <sys_id>95faca863b0d135042b15b0f23e45a6c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Compre S.A..Product Evaluation</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name>sc_cat_item_category_95faca863b0d135042b15b0f23e45a6c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 17:41:12</sys_updated_on>
+    </sc_cat_item_category>
+</record_update>
