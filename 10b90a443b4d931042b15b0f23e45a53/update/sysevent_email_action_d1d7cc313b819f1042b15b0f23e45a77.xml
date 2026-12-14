@@ -52,7 +52,7 @@
 <td style="padding: 30px;">
 <div style="margin-bottom: 22px; text-align: center;"><span style="display: inline-block; padding: 9px 20px; background-color: #fde8e8; color: #c62828; border-radius: 20px; font-size: 13px; font-weight: bold;"> REJECTED </span></div>
 <h2 style="margin: 0 0 15px; color: #24364b; font-size: 20px;">Product Evaluation Rejected</h2>
-<p style="margin: 0 0 15px; font-size: 14px; line-height: 1.7;">Hello,</p>
+<p style="margin: 0 0 15px; font-size: 14px; line-height: 1.7;">Hello, ${opened_by.first_name}</p>
 <p style="margin: 0 0 22px; font-size: 14px; line-height: 1.7; color: #555555;">We regret to inform you that the product evaluation has been <strong style="color: #c62828;">rejected</strong> following the review process. Please find the evaluation details below.</p>
 <!-- Product Information -->
 <table style="background-color: #f7f8fa; border: 1px solid #e5e8ed; border-radius: 6px; margin-bottom: 22px;" border="0" width="100%" cellspacing="0" cellpadding="0">
@@ -118,7 +118,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>d1d7cc313b819f1042b15b0f23e45a77</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name>Reproved Evaluation </sys_name>
         <sys_overrides/>
         <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
@@ -126,7 +126,7 @@
         <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
         <sys_update_name>sysevent_email_action_d1d7cc313b819f1042b15b0f23e45a77</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-09 14:53:55</sys_updated_on>
+        <sys_updated_on>2026-12-10 23:00:36</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>

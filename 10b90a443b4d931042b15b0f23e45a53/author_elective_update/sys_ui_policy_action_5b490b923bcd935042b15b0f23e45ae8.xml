@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>true</disabled>
+        <field>opened_by</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 16:52:28</sys_created_on>
+        <sys_id>5b490b923bcd935042b15b0f23e45ae8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>opened_by</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name>sys_ui_policy_action_5b490b923bcd935042b15b0f23e45ae8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 16:52:28</sys_updated_on>
+        <table>x_2336468_produc_0_evaluation</table>
+        <ui_policy display_value="Modify read-only fields when the status is completed or Reproved.">28c70fde3b8d935042b15b0f23e45ae0</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=5b490b923bcd935042b15b0f23e45ae8"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</application>
+        <file_path/>
+        <instance_id>6b2933233bb017dc677f04e0b5e45a15</instance_id>
+        <instance_name>dev504162</instance_name>
+        <name>sys_ui_policy_action_5b490b923bcd935042b15b0f23e45ae8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>true</disabled><field>opened_by</field><field_message/><field_message_type>none</field_message_type><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 16:52:28</sys_created_on><sys_id>5b490b923bcd935042b15b0f23e45ae8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>opened_by</sys_name><sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope><sys_update_name>sys_ui_policy_action_5b490b923bcd935042b15b0f23e45ae8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 16:52:28</sys_updated_on><table>x_2336468_produc_0_evaluation</table><ui_policy display_value="Modify read-only fields when the status is completed or Reproved.">28c70fde3b8d935042b15b0f23e45ae0</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=5b490b923bcd935042b15b0f23e45ae8"/></record_update>]]></payload>
+        <payload_hash>1584908830</payload_hash>
+        <record_name>opened_by</record_name>
+        <reverted_from/>
+        <source>e5bafa5d3b4ddb1042b15b0f23e45aeb</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 16:52:28</sys_created_on>
+        <sys_id>4169cb923bcd935042b15b0f23e45ad1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a266053b9d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 16:52:28</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>0169cb9280cd9350a382d80ee9763fd0</update_guid>
+        <update_guid_history>0169cb9280cd9350a382d80ee9763fd0:1584908830</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-12 23:05:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>750b1c9e97ff44e9a02c3d32d0b29729</sys_id>
+        <sys_metadata>5b490b923bcd935042b15b0f23e45ae8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>opened_by</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_parent display_value="Modify read-only fields when the status is Completed or Reproved.">28c70fde3b8d935042b15b0f23e45ae0</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_scope_delete display_value="">6deaae412a0646e0a99e75ff2ffce049</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_5b490b923bcd935042b15b0f23e45ae8</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_5b490b923bcd935042b15b0f23e45ae8">4169cb923bcd935042b15b0f23e45ad1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-12 23:05:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
