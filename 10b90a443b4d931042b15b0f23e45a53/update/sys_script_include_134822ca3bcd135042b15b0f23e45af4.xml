@@ -16,14 +16,16 @@ ProdEvalUtils.prototype = {
 	refQualProduct: function() {
 		var evaluatedProducts = [];
 		var availableProducts = [];
+		var evaluationCount = {};
 
 		// 1 - Buscar avaliações feitas pelo usuário logado
 
 		var grEvaluation =  new GlideRecord("x_2336468_produc_0_evaluation");
 		grEvaluation.addQuery("opened_by", gs.getUserID());
 		grEvaluation.addQuery("state", "!=", 4);
-		grEvaluation.query();
+		grEvaluation.query(); // Tenho todos os produtos que o usuário não avaliou
 
+	
 		while(grEvaluation.next()){
 			evaluatedProducts.push(grEvaluation.getValue("product"));
 		}
@@ -32,14 +34,36 @@ ProdEvalUtils.prototype = {
 
 		var grProduct = new GlideRecord("x_2336468_produc_0_product");
 		grProduct.addQuery("sys_id", "NOT IN", evaluatedProducts.join(","));
-
 		grProduct.query();
 
-		while (grProduct.next()) {
-			availableProducts.push(grProduct.getUniqueValue());
+		// while (grProduct.next()) {
+		// 	availableProducts.push(grProduct.getUniqueValue());
+		// }
+
+		// 3- Contar as avaliações por produto
+		var gaEvaluation = new GlideAggregate("x_2336468_produc_0_evaluation");
+		gaEvaluation.groupBy("product");
+		gaEvaluation.addAggregate("COUNT");
+		gaEvaluation.query();
+
+		while(gaEvaluation.next()){
+			var productId = gaEvaluation.getValue("product");
+			var count = parseInt(gaEvaluation.getAggregate("COUNT"));
+			evaluationCount[productId] = count;
 		}
 
-		// 3 - Recupera os registros dos produtos disponíveis
+		// 4 - Filtra os produtos
+
+		while(grProduct.next()){
+			var currentProduct = grProduct.getUniqueValue();
+			var currentCount = evaluationCount[currentProduct] || 0;
+
+			if(currentCount < 5){
+				availableProducts.push(currentProduct);
+			}
+		}
+
+		// 4 - Recupera os registros dos produtos disponíveis
 
 		return "sys_idIN" + availableProducts.join(",");
 
@@ -51,13 +75,13 @@ ProdEvalUtils.prototype = {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-10 21:26:37</sys_created_on>
         <sys_id>134822ca3bcd135042b15b0f23e45af4</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_name>ProdEvalUtils</sys_name>
         <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
         <sys_update_name>sys_script_include_134822ca3bcd135042b15b0f23e45af4</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 14:50:08</sys_updated_on>
+        <sys_updated_on>2026-12-15 17:50:15</sys_updated_on>
     </sys_script_include>
 </record_update>

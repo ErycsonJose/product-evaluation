@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_formatter">
+    <sys_ui_formatter action="DELETE">
+        <active>true</active>
+        <angular_module/>
+        <formatter/>
+        <name>Product Evaluation Formatter</name>
+        <seismic_component/>
+        <sys_class_name>sys_ui_formatter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 14:07:43</sys_created_on>
+        <sys_id>6520461b3b855b5042b15b0f23e45aa6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Product Evaluation Formatter</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_update_name>sys_ui_formatter_6520461b3b855b5042b15b0f23e45aa6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 14:07:43</sys_updated_on>
+        <table>x_2336468_produc_0_evaluation</table>
+        <type>formatter</type>
+        <widget/>
+    </sys_ui_formatter>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</application>
+        <file_path/>
+        <instance_id>6b2933233bb017dc677f04e0b5e45a15</instance_id>
+        <instance_name>dev504162</instance_name>
+        <name>sys_ui_formatter_6520461b3b855b5042b15b0f23e45aa6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_formatter"><sys_ui_formatter action="INSERT_OR_UPDATE"><active>true</active><angular_module/><formatter/><name>Product Evaluation Formatter</name><seismic_component/><sys_class_name>sys_ui_formatter</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-14 14:07:43</sys_created_on><sys_id>6520461b3b855b5042b15b0f23e45aa6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Product Evaluation Formatter</sys_name><sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package><sys_policy/><sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope><sys_update_name>sys_ui_formatter_6520461b3b855b5042b15b0f23e45aa6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-14 14:07:43</sys_updated_on><table>x_2336468_produc_0_evaluation</table><type>formatter</type><widget/></sys_ui_formatter></record_update>]]></payload>
+        <payload_hash>-733811132</payload_hash>
+        <record_name>Product Evaluation Formatter</record_name>
+        <reverted_from/>
+        <source>e5bafa5d3b4ddb1042b15b0f23e45aeb</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 14:07:43</sys_created_on>
+        <sys_id>01704e1b3b855b5042b15b0f23e45ad5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a274e177fc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 14:07:43</sys_updated_on>
+        <type>UI Formatter</type>
+        <update_guid>cd704e1bbe855b504f55957b854593d3</update_guid>
+        <update_guid_history>cd704e1bbe855b504f55957b854593d3:-733811132</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-14 14:11:31</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_formatter">sys_ui_formatter</sys_db_object>
+        <sys_id>e22ccf3ee17b4a44baf27bb203bc1f89</sys_id>
+        <sys_metadata>6520461b3b855b5042b15b0f23e45aa6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Product Evaluation Formatter</sys_name>
+        <sys_package display_value="Product Evaluation" source="x_2336468_produc_0">10b90a443b4d931042b15b0f23e45a53</sys_package>
+        <sys_parent display_value="Evaluation">e641ea8c3bcd931042b15b0f23e45afc</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Product Evaluation">10b90a443b4d931042b15b0f23e45a53</sys_scope>
+        <sys_scope_delete display_value="">6deaae412a0646e0a99e75ff2ffce049</sys_scope_delete>
+        <sys_update_name>sys_ui_formatter_6520461b3b855b5042b15b0f23e45aa6</sys_update_name>
+        <sys_update_version display_value="sys_ui_formatter_6520461b3b855b5042b15b0f23e45aa6">01704e1b3b855b5042b15b0f23e45ad5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 14:11:31</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
