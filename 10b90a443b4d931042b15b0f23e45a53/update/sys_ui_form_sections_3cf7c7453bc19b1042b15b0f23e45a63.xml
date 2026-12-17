@@ -3,16 +3,16 @@
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-07 19:33:46</sys_created_on>
+            <sys_created_on>2026-12-16 17:18:21</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>0df7c7453bc19b1042b15b0f23e45a82</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_id>b44f70083b959f5042b15b0f23e45a18</sys_id>
+            <sys_mod_count>1</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_2336468_produc_0_store" name="x_2336468_produc_0_store" sys_domain="global" view="Default view">3cf7c7453bc19b1042b15b0f23e45a63</sys_ui_form>
-            <sys_ui_section caption="NULL" display_value="" name="x_2336468_produc_0_store" sys_domain="global" view="Default view">145f66c43b41d31042b15b0f23e45a68</sys_ui_section>
+            <sys_ui_section caption="Store" display_value="Store" name="x_2336468_produc_0_store" sys_domain="global" view="Default view">784f30083b959f5042b15b0f23e45ab2</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-07 19:33:46</sys_updated_on>
+            <sys_updated_on>2026-12-16 17:18:21</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
@@ -27,6 +27,20 @@
             <sys_ui_section caption="Coordinates" display_value="Coordinates" name="x_2336468_produc_0_store" sys_domain="global" view="Default view">b8f7c7453bc19b1042b15b0f23e45a60</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-07 19:33:46</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-16 17:44:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>333541c03bd59f5042b15b0f23e45a65</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_2336468_produc_0_store" name="x_2336468_produc_0_store" sys_domain="global" view="Default view">3cf7c7453bc19b1042b15b0f23e45a63</sys_ui_form>
+            <sys_ui_section caption="Via CEP Integration" display_value="Via CEP Integration" name="x_2336468_produc_0_store" sys_domain="global" view="Default view">773541c03bd59f5042b15b0f23e45a60</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-16 17:44:28</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_2336468_produc_0_store</name>

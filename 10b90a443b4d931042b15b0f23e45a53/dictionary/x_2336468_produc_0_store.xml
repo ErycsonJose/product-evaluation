@@ -1,3 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c05f2a083b41d31042b15b0f23e45a8e" extends="cmn_location" label="Store" max_length="40" name="x_2336468_produc_0_store" type="collection"/>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c05f2a083b41d31042b15b0f23e45a8e" extends="cmn_location" label="Store" max_length="40" name="x_2336468_produc_0_store" type="collection">
+        <element choice="1" label="Via CEP Integration Status" max_length="255" name="via_cep_integration_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Integrating" sequence="0" value="2"/>
+                <element inactive_on_update="false" label="Integration Success" sequence="1" value="3"/>
+                <element inactive_on_update="false" label="Integration Failure" sequence="2" value="4"/>
+            </choice>
+        </element>
+        <element label="Via CEP Integration Error Message" max_length="40" name="via_cep_integration_error_message" type="string"/>
+    </element>
 </database>
